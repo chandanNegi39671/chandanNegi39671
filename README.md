@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=190&section=header&text=CHANDAN%20SINGH&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ASSISTED%20PYTHON%20DEVELOPER%20%E2%80%A2%20GENAI%20%26%20PROMPT%20ENGINEERING&descAlignY=60&descSize=16" width="100%"/>
+# CHANDAN SINGH
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=F75C7E&center=true&vCenter=true&width=720&lines=Learning+AI+by+building+projects;Python+%7C+SQL+%7C+MySQL;Generative+AI+%26+Prompt+Engineering;Using+AI+tools+to+build%2C+debug+and+learn" alt="Typing SVG"/>
+### AI-Assisted Python Developer
+
+**Generative AI · Prompt Engineering · B.Tech CSE 2027**
+
+*I build AI projects with Python and modern AI tools, and learn how they work by building them.*
 
 <br/>
 
-<a href="https://www.linkedin.com/in/chandan-singh-3967ramola">
-<img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
-</a>
-<a href="https://huggingface.co/negi3961">
-<img src="https://img.shields.io/badge/HUGGING%20FACE-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/>
-</a>
-<a href="mailto:chandanramola3967@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
-</a>
+<img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB"/> <img src="https://img.shields.io/badge/SQL-161B22?style=for-the-badge"/> <img src="https://img.shields.io/badge/MySQL-161B22?style=for-the-badge&logo=mysql&logoColor=4479A1"/> <img src="https://img.shields.io/badge/GenAI%20%26%20RAG-161B22?style=for-the-badge"/> <img src="https://img.shields.io/badge/Prompt%20Engineering-161B22?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/chandan-singh-3967ramola"><img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/></a> <a href="https://huggingface.co/negi3961"><img src="https://img.shields.io/badge/HUGGING%20FACE-161B22?style=for-the-badge&logo=huggingface&logoColor=FFD21E"/></a> <a href="mailto:chandanramola3967@gmail.com"><img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335"/></a>
 
 </div>
 
@@ -45,10 +45,6 @@ I have basic Python and SQL knowledge, and I understand AI/ML concepts, includin
 | Prompt writing & refinement | Matplotlib, Seaborn *(basic)* | AI/ML fundamentals |
 
 </div>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github" />
-</p>
 
 **Tools I have used inside specific projects** (not claims of expertise): FastAPI, React, TypeScript, PostgreSQL, LangChain, Groq, YOLOv8.
 
@@ -151,21 +147,7 @@ ML and GenAI concepts, step by step
 
 ---
 
-## `07` — GITHUB
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=chandanNegi39671&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=chandanNegi39671&theme=radical&hide_border=true" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chandanNegi39671&layout=compact&theme=radical&hide_border=true" width="42%"/>
-
-</div>
-
----
+## `07` — GET IN TOUCH
 
 <div align="center">
 
@@ -175,12 +157,6 @@ ML and GenAI concepts, step by step
 
 <br/>
 
-<a href="mailto:chandanramola3967@gmail.com">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT-F75C7E?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=100&section=footer" width="100%"/>
+<a href="mailto:chandanramola3967@gmail.com"><img src="https://img.shields.io/badge/LET'S%20CONNECT-F75C7E?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
