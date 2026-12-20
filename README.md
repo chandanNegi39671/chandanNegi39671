@@ -1,14 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=190&section=header&text=CHANDAN%20SINGH&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20ENGINEER%20%E2%80%A2%20COMPUTER%20VISION%20%E2%80%A2%20LLMs&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20&height=190&section=header&text=CHANDAN%20SINGH&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI-ASSISTED%20PYTHON%20DEVELOPER%20%E2%80%A2%20GENAI%20%26%20PROMPT%20ENGINEERING&descAlignY=60&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=F75C7E&center=true&vCenter=true&width=720&lines=Building+AI+systems+that+ship;Computer+Vision+%7C+RAG+%7C+Agentic+AI;Model+%E2%86%92+API+%E2%86%92+Product;Python+%7C+PyTorch+%7C+FastAPI+%7C+Docker" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=F75C7E&center=true&vCenter=true&width=720&lines=Learning+AI+by+building+projects;Python+%7C+SQL+%7C+MySQL;Generative+AI+%26+Prompt+Engineering;Using+AI+tools+to+build%2C+debug+and+learn" alt="Typing SVG"/>
 
 <br/>
 
-<a href="https://chandan-singh-ai-ml.vercel.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
 <a href="https://www.linkedin.com/in/chandan-singh-3967ramola">
 <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
 </a>
@@ -25,88 +22,65 @@
 
 ## `01` — WHO I AM
 
-**B.Tech Computer Science · Expected 2027 · CGPA 8.3/10**
+**B.Tech Computer Science · Expected 2027 · CGPA 8.3/10 (through 6th semester)**
 
-I build **end-to-end AI/ML systems** — not just models.
+I am a final-year student who builds AI-powered projects using modern AI tools. I use **ChatGPT, Google Gemini, Claude and Antigravity** to understand problems, write and refine prompts, generate and debug code, and learn new concepts along the way.
 
-My work sits at the intersection of:
+I have basic Python and SQL knowledge, and I understand AI/ML concepts, including how **embeddings, chunking and vector search** fit together in a RAG pipeline. I am still growing my skills, and I am looking for **AI/GenAI, Python and data internships** where I can learn from a team.
 
-`Computer Vision` · `Machine Learning` · `LLMs` · `RAG` · `Agentic AI` · `Backend Engineering`
-
-I like taking a problem from:
-
-**data → model → inference → API → product**
-
-> **Build it. Evaluate it. Ship it.**
+> **Build it. Read it. Understand it. Improve it.**
 
 ---
 
-## `02` — WHAT I BUILD
+## `02` — WHAT I WORK WITH
 
 <div align="center">
 
-|   🧠 AI / ML   |  👁️ Computer Vision  | ⚡ AI Engineering |
-| :------------: | :-------------------: | :--------------: |
-| Classification |         YOLOv8        |      FastAPI     |
-|     XGBoost    |       MediaPipe       |       Flask      |
-|  Random Forest |          LSTM         |     REST APIs    |
-|   RAG / LLMs   | Semantic Segmentation |    PostgreSQL    |
-|   Agentic AI   |         OpenCV        |      Docker      |
+| 🤖 AI Tools & Prompting | 🐍 Programming & Data | 🧠 GenAI & Concepts |
+| :---------------------: | :-------------------: | :-----------------: |
+| ChatGPT | Python | Embeddings |
+| Google Gemini | SQL | Text chunking |
+| Claude | MySQL | Vector search, FAISS |
+| Antigravity | NumPy, Pandas *(basic)* | RAG basics |
+| Prompt writing & refinement | Matplotlib, Seaborn *(basic)* | AI/ML fundamentals |
 
 </div>
 
-### Core Stack
-
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,flask,react,typescript,postgresql,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github" />
 </p>
 
-<p align="center">
-
-<img src="https://img.shields.io/badge/YOLOv8-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/HuggingFace-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/XGBoost-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/MediaPipe-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/Redis-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/AMD%20ROCm-161B22?style=flat-square"/>
-
-</p>
+**Tools I have used inside specific projects** (not claims of expertise): FastAPI, React, TypeScript, PostgreSQL, LangChain, Groq, YOLOv8.
 
 ---
 
 # `03` — SELECTED WORK
 
-### 🔴 NikaAI
+### 🏢 AI Internship · SWYNEX Technologies *(Sep – Oct 2026)*
 
-**Industrial AI · Computer Vision · LLM**
+Built a **banking support query router** across four project tasks: an intent classifier on the BANKING77 dataset (77 intents), a FastAPI service with PII redaction and Gemini-drafted replies, a safety guard, and a final application with a web demo and CLI.
 
-AI-powered manufacturing quality system combining **YOLOv8 defect detection, uncertainty-aware inference and LLM-based reasoning**.
-
-`YOLOv8` `PyTorch` `Gemma` `FastAPI` `PostgreSQL` `Docker` `ROCm`
-
-**→ [Explore NikaAI](https://github.com/chandanNegi39671/NikaAI)**
+`90.91% accuracy` · `0.909 macro-F1` · `unsafe auto-routes cut from 8 to 0 on 50 labelled cases` · `46 passing tests`
 
 ---
 
-### 🟣 HR-RAG-Assistant
+### 🔴 NikaAI
 
-**RAG · LLM · Document Intelligence**
+**Industrial defect detection · Hugging Face · AMD AI Hackathon**
 
-A grounded HR policy assistant using **document retrieval, Jina embeddings, FAISS and LangChain** to generate context-aware answers.
+Fine-tuned a **YOLOv8s** model on about 29,000 public images across 17 defect classes, reaching **83.0% mAP@0.5**. The model and a demo Space are public on Hugging Face, and the model card lists known weak classes.
 
-`LangChain` `FAISS` `Jina` `Groq` `Python`
+`YOLOv8s` `Python` `Hugging Face` `Kaggle`
 
-**→ [Explore HR-RAG-Assistant](https://github.com/chandanNegi39671/HR-RAG-Assistant)**
+**→ [Explore NikaAI](https://github.com/chandanNegi39671/NikaAI)**  ·  **→ [Model on Hugging Face](https://huggingface.co/negi3961/factory-defect-guard)**
 
 ---
 
 ### 🔵 MedVoice-AI
 
-**Agentic AI · Healthcare · Backend**
+**Agentic AI · Healthcare · Full stack**
 
-AI-assisted clinical documentation pipeline covering **audio transcription, EMR generation, validation and PDF export**.
+Built with AI-assisted development: a clinical documentation platform that turns recorded clinic visits into draft medical records (EMR). It has 34 API routes, 9 database tables, a React + TypeScript doctor dashboard, and 7 bounded Groq-based agents that fall back safely and flag uncertain output for doctor review. It also includes consent logging, JWT login, PDF export and automatic audio deletion.
 
 `FastAPI` `Groq` `PostgreSQL` `React` `TypeScript`
 
@@ -114,139 +88,70 @@ AI-assisted clinical documentation pipeline covering **audio transcription, EMR 
 
 ---
 
-### 🟠 HABS
+### 🟣 HR-RAG-Assistant
 
-**Machine Learning · Full Stack · Healthcare**
+**RAG · Document question answering**
 
-Full-stack appointment platform with a **Random Forest no-show prediction model**, feature engineering and SHAP-based explainability.
+A RAG pipeline over HR policy documents: recursive chunking, Jina embeddings, a saved FAISS index and top-3 retrieval, used as a search tool by a LangChain agent on Groq. It answers only from retrieved text and declines when unsure.
 
-`Random Forest` `SHAP` `FastAPI` `React` `PostgreSQL`
+`LangChain` `FAISS` `Jina` `Groq` `Streamlit`
 
-**→ [Explore HABS](https://github.com/chandanNegi39671/HABS-PROJECT)**
-
----
-
-### 🟢 SIGNSPEAK
-
-**Computer Vision · Sequence Learning · Real Time**
-
-Real-time sign recognition using **MediaPipe hand landmarks + temporal LSTM sequences** for word-level prediction.
-
-`MediaPipe` `LSTM` `OpenCV` `Flask` `React`
-
-**→ [Explore SIGNSPEAK](https://github.com/chandanNegi39671/SIGNSPEAK)**
+**→ [Explore HR-RAG-Assistant](https://github.com/chandanNegi39671/HR-RAG-Assistant)**
 
 ---
 
-### 🟡 TRINETRA
+### 🗂️ More projects
 
-**AI Security · Classification · Threat Intelligence**
-
-Real-time scam detection system combining **XGBoost, security heuristics, OCR, URL analysis and threat intelligence**.
-
-`XGBoost` `OCR` `Flask` `Twilio` `Safe Browsing API`
-
-**→ [Explore TRINETRA](https://github.com/chandanNegi39671/TRINETRA)**
+- **[HABS](https://github.com/chandanNegi39671/HABS-PROJECT)** — appointment booking platform with a Random Forest no-show prediction model and SHAP explanations.
+- **[SIGNSPEAK](https://github.com/chandanNegi39671/SIGNSPEAK)** — real-time sign recognition using MediaPipe hand landmarks and an LSTM.
+- **[TRINETRA](https://github.com/chandanNegi39671/TRINETRA)** — scam detection using XGBoost, URL analysis and OCR.
 
 ---
 
-## `04` — MY AI TOOLBOX
+## `04` — HOW I WORK
 
 ```text
-Machine Learning
-├── Scikit-learn
-├── XGBoost
-└── Random Forest
+  Understand the problem
+          ↓
+  Write a clear prompt
+          ↓
+  Generate code with AI tools
+          ↓
+  Read it, run it, test it
+          ↓
+  Debug and ask "why does this work?"
+          ↓
+  Document what I learned
+```
 
-Deep Learning
-├── PyTorch
-├── TensorFlow
-├── YOLOv8
-├── LSTM
-└── DeepLabV3+
+I use AI tools as a fast way to build and learn, and I try to understand the code I ship.
 
-LLM Engineering
-├── LangChain
-├── RAG
-├── FAISS
-├── Hugging Face
-├── Groq
-└── Agentic Workflows
+---
 
-Backend
-├── FastAPI
-├── Flask
-├── REST APIs
-└── WebSockets
+## `05` — CERTIFICATIONS
 
-Data & Infrastructure
-├── PostgreSQL
-├── Redis
-├── Docker
-├── Git / GitHub
-└── AMD ROCm
+- AI/ML for Geodata Analytics, Indian Institute of Remote Sensing (ISRO, Dept. of Space), Aug 2026
+- Machine Learning with Python (ML0101EN), IBM
+- Tata Group Data Visualisation and GenAI-Powered Data Analytics Job Simulations
+- OpenCV Bootcamp
+
+---
+
+## `06` — CURRENTLY LEARNING
+
+```text
+Stronger Python fundamentals
+        +
+SQL and MySQL practice
+        +
+Reading and explaining the code in my own projects
+        +
+ML and GenAI concepts, step by step
 ```
 
 ---
 
-## `05` — ENGINEERING MINDSET
-
-I care about the layer **after the model**.
-
-```text
-        DATA
-          ↓
-     PREPROCESSING
-          ↓
-       MODEL
-          ↓
-      EVALUATION
-          ↓
-       INFERENCE
-          ↓
-        API
-          ↓
-       PRODUCT
-          ↓
-      MONITORING
-```
-
-That means thinking about:
-
-**reproducibility · validation · security · latency · reliability · deployment**
-
----
-
-## `06` — NUMBERS THAT MATTER
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/29K%2B-Industrial%20Images-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/17-Defect%20Classes-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/83%25-mAP%400.5-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/8%2B-AI%20Projects-161B22?style=for-the-badge"/>
-
-</div>
-
----
-
-## `07` — CURRENTLY EXPLORING
-
-```text
-Advanced Computer Vision
-        +
-LLM / RAG Systems
-        +
-Agentic AI
-        +
-MLOps & Production Infrastructure
-```
-
-I'm particularly interested in **AI systems that are reliable enough to move beyond a notebook and into real products.**
-
----
-
-## `08` — GITHUB
+## `07` — GITHUB
 
 <div align="center">
 
@@ -264,9 +169,9 @@ I'm particularly interested in **AI systems that are reliable enough to move bey
 
 <div align="center">
 
-### `MODEL → API → PRODUCT`
+### `LEARN → BUILD → IMPROVE`
 
-**Let's build something worth shipping.**
+**Open to AI/GenAI, Python and data internships.**
 
 <br/>
 
